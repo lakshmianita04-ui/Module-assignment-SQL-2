@@ -125,4 +125,8 @@ select * from customer_returns;
 
 
 Display the return details along with the customer details of those who have churned and have made complaints.
-
+select * from customer_returns;
+select c.CustomerID,c.ChurnStatus,c. Tenure,c.CityTier,c.PreferredPaymentMode,c.PreferredOrderCat,c.ComplaintReceived,r.ReturnID,r.CustomerID,r.ReturnDate,r. RefundAmount
+from customer_churn as c
+inner join customer_returns as r
+on c.CustomerID=r.CustomerID;
