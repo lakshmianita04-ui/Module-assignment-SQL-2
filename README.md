@@ -130,3 +130,5 @@ select c.CustomerID,c.ChurnStatus,c. Tenure,c.CityTier,c.PreferredPaymentMode,c.
 from customer_churn as c
 inner join customer_returns as r
 on c.CustomerID=r.CustomerID;
+
+
